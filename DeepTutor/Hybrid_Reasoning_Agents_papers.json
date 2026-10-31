@@ -1,0 +1,105 @@
+[
+  {
+    "arxiv_id": "2504.16021v1",
+    "title": "Navigating the State of Cognitive Flow: Context-Aware AI Interventions for Effective Reasoning Support",
+    "authors": [
+      "Dinithi Dissanayake",
+      "Suranga Nanayakkara"
+    ],
+    "summary": "Flow theory describes an optimal cognitive state where individuals experience deep focus and intrinsic motivation when a task's difficulty aligns with their skill level. In AI-augmented reasoning, interventions that disrupt the state of cognitive flow can hinder rather than enhance decision-making. This paper proposes a context-aware cognitive augmentation framework that adapts interventions based on three key contextual factors: type, timing, and scale. By leveraging multimodal behavioral cues (e.g., gaze behavior, typing hesitation, interaction speed), AI can dynamically adjust cognitive support to maintain or restore flow. We introduce the concept of cognitive flow, an extension of flow theory in AI-augmented reasoning, where interventions are personalized, adaptive, and minimally intrusive. By shifting from static interventions to context-aware augmentation, our approach ensures that AI systems support deep engagement in complex decision-making and reasoning without disrupting cognitive immersion.",
+    "published": "2025-04-22T16:35:39Z",
+    "updated": "2025-04-22T16:35:39Z",
+    "primary_category": "cs.HC",
+    "categories": [
+      "cs.HC",
+      "cs.AI"
+    ],
+    "abs_url": "https://arxiv.org/abs/2504.16021v1",
+    "pdf_url": "https://arxiv.org/pdf/2504.16021v1",
+    "doi": ""
+  },
+  {
+    "arxiv_id": "1706.05261v1",
+    "title": "From Propositional Logic to Plausible Reasoning: A Uniqueness Theorem",
+    "authors": [
+      "Kevin S. Van Horn"
+    ],
+    "summary": "We consider the question of extending propositional logic to a logic of plausible reasoning, and posit four requirements that any such extension should satisfy. Each is a requirement that some property of classical propositional logic be preserved in the extended logic; as such, the requirements are simpler and less problematic than those used in Cox's Theorem and its variants. As with Cox's Theorem, our requirements imply that the extended logic must be isomorphic to (finite-set) probability theory. We also obtain specific numerical values for the probabilities, recovering the classical definition of probability as a theorem, with truth assignments that satisfy the premise playing the role of the \"possible cases.\"",
+    "published": "2017-06-16T13:13:45Z",
+    "updated": "2017-06-16T13:13:45Z",
+    "primary_category": "cs.AI",
+    "categories": [
+      "cs.AI",
+      "cs.LO"
+    ],
+    "abs_url": "https://arxiv.org/abs/1706.05261v1",
+    "pdf_url": "https://arxiv.org/pdf/1706.05261v1",
+    "doi": "10.1016/j.ijar.2017.06.003"
+  },
+  {
+    "arxiv_id": "2602.14224v1",
+    "title": "The Interspeech 2026 Audio Reasoning Challenge: Evaluating Reasoning Process Quality for Audio Reasoning Models and Agents",
+    "authors": [
+      "Ziyang Ma",
+      "Ruiyang Xu",
+      "Yinghao Ma",
+      "Chao-Han Huck Yang",
+      "Bohan Li",
+      "Jaeyeon Kim",
+      "Jin Xu",
+      "Jinyu Li",
+      "Carlos Busso",
+      "Kai Yu",
+      "Eng Siong Chng",
+      "Xie Chen"
+    ],
+    "summary": "Recent Large Audio Language Models (LALMs) excel in understanding but often lack transparent reasoning. To address this \"black-box\" limitation, we organized the Audio Reasoning Challenge at Interspeech 2026, the first shared task dedicated to evaluating Chain-of-Thought (CoT) quality in the audio domain. The challenge introduced MMAR-Rubrics, a novel instance-level protocol assessing the factuality and logic of reasoning chains. Featured Single Model and Agent tracks, the competition attracting 156 teams from 18 countries and regions. Results show agent systems currently lead in reasoning quality, utilizing iterative tool orchestration and cross-modal analysis. Besides, single models are rapidly advancing via reinforcement learning and sophisticated data pipeline. We details the challenge design, methodology, and a comprehensive analysis of state-of-the-art systems, providing new insights for explainable audio intelligence.",
+    "published": "2026-02-15T16:38:09Z",
+    "updated": "2026-02-15T16:38:09Z",
+    "primary_category": "cs.SD",
+    "categories": [
+      "cs.SD",
+      "cs.CL",
+      "cs.MM"
+    ],
+    "abs_url": "https://arxiv.org/abs/2602.14224v1",
+    "pdf_url": "https://arxiv.org/pdf/2602.14224v1",
+    "doi": ""
+  },
+  {
+    "arxiv_id": "2505.07486v1",
+    "title": "Shots and Boosters: Exploring the Use of Combined Prebunking Interventions to Raise Critical Thinking and Create Long-Term Protection Against Misinformation",
+    "authors": [
+      "Huiyun Tang",
+      "Anastasia Sergeeva"
+    ],
+    "summary": "The problem of how to effectively mitigate the flow of misinformation remains a significant challenge. The classical approach to this is public disapproval of claims or \"debunking.\" The approach is still widely used on social media, but it has some severe limitations in terms of applicability and efficiency. An alternative strategy is to enhance individuals' critical thinking through educational interventions. Instead of merely disproving misinformation, these approaches aim to strengthen users' reasoning skills, enabling them to evaluate and reject false information independently. In this position paper, we explore a combination of intervention methods designed to improve critical thinking in the context of online media consumption. We highlight the role of AI in supporting different stages of these interventions and present a design concept that integrates AI-driven strategies to foster critical reasoning and media literacy.",
+    "published": "2025-05-12T12:19:31Z",
+    "updated": "2025-05-12T12:19:31Z",
+    "primary_category": "cs.HC",
+    "categories": [
+      "cs.HC"
+    ],
+    "abs_url": "https://arxiv.org/abs/2505.07486v1",
+    "pdf_url": "https://arxiv.org/pdf/2505.07486v1",
+    "doi": ""
+  },
+  {
+    "arxiv_id": "2507.08804v1",
+    "title": "Cognitive Dissonance Artificial Intelligence (CD-AI): The Mind at War with Itself. Harnessing Discomfort to Sharpen Critical Thinking",
+    "authors": [
+      "Delia Deliu"
+    ],
+    "summary": "AI-augmented systems are traditionally designed to streamline human decision-making by minimizing cognitive load, clarifying arguments, and optimizing efficiency. However, in a world where algorithmic certainty risks becoming an Orwellian tool of epistemic control, true intellectual growth demands not passive acceptance but active struggle. Drawing on the dystopian visions of George Orwell and Philip K. Dick - where reality is unstable, perception malleable, and truth contested - this paper introduces Cognitive Dissonance AI (CD-AI): a novel framework that deliberately sustains uncertainty rather than resolving it. CD-AI does not offer closure, but compels users to navigate contradictions, challenge biases, and wrestle with competing truths. By delaying resolution and promoting dialectical engagement, CD-AI enhances reflective reasoning, epistemic humility, critical thinking, and adaptability in complex decision-making. This paper examines the theoretical foundations of the approach, presents an implementation model, explores its application in domains such as ethics, law, politics, and science, and addresses key ethical concerns - including decision paralysis, erosion of user autonomy, cognitive manipulation, and bias in AI reasoning. In reimagining AI as an engine of doubt rather than a deliverer of certainty, CD-AI challenges dominant paradigms of AI-augmented reasoning and offers a new vision - one in which AI sharpens the mind not by resolving conflict, but by sustaining it. Rather than reinforcing Huxleyan complacency or pacifying the user into intellectual conformity, CD-AI echoes Nietzsche's vision of the Uebermensch - urging users to transcend passive cognition through active epistemic struggle.",
+    "published": "2025-04-23T03:18:05Z",
+    "updated": "2025-04-23T03:18:05Z",
+    "primary_category": "cs.HC",
+    "categories": [
+      "cs.HC",
+      "cs.CY"
+    ],
+    "abs_url": "https://arxiv.org/abs/2507.08804v1",
+    "pdf_url": "https://arxiv.org/pdf/2507.08804v1",
+    "doi": ""
+  }
+]
